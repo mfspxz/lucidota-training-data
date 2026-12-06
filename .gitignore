@@ -6,3 +6,7 @@ recovery-secrets.local.jsonl
 clean/
 staging/
 __pycache__/
+WORKLOG.md
+adaption/dpo.jsonl
+examples/cy-traces.jsonl
+adaption-sft-dpo-dec5.zip

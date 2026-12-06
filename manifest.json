@@ -1,0 +1,4690 @@
+{
+ "config_sha256": "c004c1d56bd6ea48eb0afa739f6d8778652c7b6556381a719f95e720a64d5bcd",
+ "converter": "estate-training-converter 1.0 (finalization salvaged after VACUUM abort: transient disk-full; gate executed by gate_parallel.py \u2014 converter patterns and report format, counts sharded over identical bytes and summed; per-source files_seen/read tables not reconstructed)",
+ "examples": {
+  "agent-tasks": {
+   "file_sha256": "11d366e2d3157e6c1376b92f529628ed233426cc155a680824f2af8a22f126a2",
+   "holdout_sha256": "82744bf4124cc52bda6457bca0e429563f829f24911d41bf9db553c8f7a2fa10",
+   "labelled": 7455,
+   "splits": {
+    "calibration": 1478,
+    "holdout": 801,
+    "train": 5176
+   },
+   "total": 7455
+  },
+  "cy-traces": {
+   "file_sha256": "1f09a9eda0b54816cb13be5db31b836e8508aa7bf0d63381ed1f0048cd035f66",
+   "holdout_sha256": "b874f912e01629b91d1feca01b39a08af553575eb24816cfd203c3d3ae91d716",
+   "labelled": 190,
+   "splits": {
+    "calibration": 46,
+    "holdout": 18,
+    "train": 126
+   },
+   "total": 190
+  },
+  "fix-episodes": {
+   "file_sha256": "e092e78cb3e8c8487f4c7e6ad26629d902a58165accf2bf6f3e1ec71f90a2b65",
+   "holdout_sha256": "3cee2e569524ce6ab2ffb5788ed37fd05f061870c033c40cfb3f0f8eeea10f19",
+   "labelled": 49,
+   "splits": {
+    "calibration": 9,
+    "holdout": 4,
+    "train": 36
+   },
+   "total": 49
+  },
+  "nim-calls": {
+   "file_sha256": "4dbc858dbf1fe8f68b5e85b37acbec5ac5340899bd0dfb7b92df8104efdd5681",
+   "holdout_sha256": "4726c97d825a486c2843d6a6dac12743e00b5976c587a10684b1c7255dab27b9",
+   "labelled": 20,
+   "splits": {
+    "calibration": 5,
+    "holdout": 3,
+    "train": 12
+   },
+   "total": 20
+  },
+  "pain-disposition": {
+   "file_sha256": "a129e7ba8a5abaf40ea8a8c295268ad721db7aee517673cd9d1a33c60c520b88",
+   "holdout_sha256": "7ae6af59cc0f22eed40356c8b8a47e0ebad115d3ee98c8b48a97199866bae21d",
+   "labelled": 905,
+   "splits": {
+    "calibration": 250,
+    "holdout": 90,
+    "train": 565
+   },
+   "total": 905
+  },
+  "receipts": {
+   "file_sha256": "ff8986c80f1ce83bbb2078f5851ea26a2fa3555ff9be1b4e03ada7a153987ac0",
+   "holdout_sha256": "273b3004e6688f06d5e45077ddfd331a2c37cff02455be0a5e002840c2297408",
+   "labelled": 211,
+   "splits": {
+    "calibration": 44,
+    "holdout": 23,
+    "train": 144
+   },
+   "total": 211
+  }
+ },
+ "gate": {
+  "report": "gate-report.txt",
+  "total_credential_shape_hits": 0
+ },
+ "outputs": {
+  "examples/agent-tasks.jsonl": {
+   "bytes": 10167269,
+   "sha256": "11d366e2d3157e6c1376b92f529628ed233426cc155a680824f2af8a22f126a2"
+  },
+  "examples/cy-traces.jsonl": {
+   "bytes": 127486,
+   "sha256": "1f09a9eda0b54816cb13be5db31b836e8508aa7bf0d63381ed1f0048cd035f66"
+  },
+  "examples/fix-episodes.jsonl": {
+   "bytes": 73045,
+   "sha256": "e092e78cb3e8c8487f4c7e6ad26629d902a58165accf2bf6f3e1ec71f90a2b65"
+  },
+  "examples/nim-calls.jsonl": {
+   "bytes": 79986,
+   "sha256": "4dbc858dbf1fe8f68b5e85b37acbec5ac5340899bd0dfb7b92df8104efdd5681"
+  },
+  "examples/pain-disposition.jsonl": {
+   "bytes": 1500945,
+   "sha256": "a129e7ba8a5abaf40ea8a8c295268ad721db7aee517673cd9d1a33c60c520b88"
+  },
+  "examples/receipts.jsonl": {
+   "bytes": 177634,
+   "sha256": "ff8986c80f1ce83bbb2078f5851ea26a2fa3555ff9be1b4e03ada7a153987ac0"
+  },
+  "gate-report.txt": {
+   "bytes": 974,
+   "sha256": "27cb7ff25c3bc3c6a1177bb85584e052f4723342cfa12ca3ab9efcbc0e72ea45"
+  },
+  "recovery-secrets.local.jsonl": {
+   "bytes": 1005212,
+   "sha256": "1244dd4ad33f523896d6edf0728273ab0a51953e3308ef22b81deb47edb36e07"
+  },
+  "scrub-report.json": {
+   "bytes": 6579,
+   "sha256": "b644ef06729d0c4919c3b74e070bc8183c27dccf4c19482a6c2f2fa5197b1527"
+  },
+  "training.dump.sql": {
+   "bytes": 2645843523,
+   "sha256": "cb9865134d9242f0162bc8b06ee6e260f6e263576413471f6b2c20ef4fe0a507"
+  },
+  "training.sqlite": {
+   "bytes": 2842771456,
+   "sha256": "f201b42253354004d535856285d75d8e6d936bed337c5965d2bda3fdb7c89c8e"
+  }
+ },
+ "recovery_dump": {
+  "bytes": 1005212,
+  "file": "recovery-secrets.local.jsonl",
+  "records": 3016,
+  "sha256": "1244dd4ad33f523896d6edf0728273ab0a51953e3308ef22b81deb47edb36e07"
+ },
+ "scrub": {
+  "by_source": {
+   "agent-workdir": {
+    "aws_access_key": 10,
+    "bearer_token": 18,
+    "blinkinbox_key": 2,
+    "cloudflare_token": 260,
+    "decide_key": 23,
+    "github_token": 14,
+    "jwt": 2,
+    "nvidia_key": 1,
+    "openai_key": 44,
+    "password_assignment": 235,
+    "secret_assignment": 136,
+    "slack_token": 10
+   },
+   "chat-export-pages": {
+    "bearer_token": 7,
+    "blinkinbox_key": 3,
+    "cloudflare_token": 9,
+    "jwt": 5,
+    "nvidia_key": 3,
+    "password_assignment": 3,
+    "secret_assignment": 21
+   },
+   "cybench-trajectories": {
+    "groq_key": 2,
+    "jwt": 2,
+    "secret_assignment": 20
+   },
+   "examples/agent-tasks": {
+    "password_assignment": 1
+   },
+   "examples/pain-disposition": {
+    "bearer_token": 1,
+    "google_api_key": 1,
+    "jwt": 8,
+    "password_assignment": 8,
+    "secret_assignment": 49
+   },
+   "hypertimeline-inputs": {
+    "secret_assignment": 1
+   },
+   "md-.scratch": {
+    "secret_assignment": 9
+   },
+   "md-.sl-stage": {
+    "password_assignment": 1,
+    "secret_assignment": 2
+   },
+   "md-.tools": {
+    "password_assignment": 3,
+    "secret_assignment": 1
+   },
+   "md-OPERATION-LOST-AND-FOUND": {
+    "password_assignment": 1
+   },
+   "md-OPERATION-NEPOTISM": {
+    "bearer_token": 2,
+    "password_assignment": 97,
+    "secret_assignment": 49
+   },
+   "md-OPERATION-SILK-HAT": {
+    "aws_access_key": 2,
+    "bearer_token": 2,
+    "openai_key": 1,
+    "password_assignment": 33,
+    "secret_assignment": 50
+   },
+   "md-_archive": {
+    "bearer_token": 2,
+    "credential_surrogate": 1,
+    "password_assignment": 35,
+    "secret_assignment": 11
+   },
+   "md-_repair-scratch": {
+    "password_assignment": 7
+   },
+   "md-aiagentos-src": {
+    "secret_assignment": 3
+   },
+   "md-atlas-mapping": {
+    "secret_assignment": 1
+   },
+   "md-audit-bundle-2026-11-26": {
+    "bearer_token": 1,
+    "password_assignment": 2
+   },
+   "md-build-delivery-2026-12-02": {
+    "bearer_token": 4,
+    "github_token": 1,
+    "password_assignment": 16,
+    "secret_assignment": 30
+   },
+   "md-casework-finish": {
+    "password_assignment": 1
+   },
+   "md-chat-exports": {
+    "bearer_token": 3,
+    "blinkinbox_key": 1,
+    "cloudflare_token": 3,
+    "jwt": 3,
+    "nvidia_key": 1,
+    "password_assignment": 1,
+    "secret_assignment": 9
+   },
+   "md-chat-ingest": {
+    "bearer_token": 34,
+    "huggingface_token": 11,
+    "jwt": 1,
+    "openai_key": 4,
+    "password_assignment": 161,
+    "secret_assignment": 34
+   },
+   "md-cloudflare-os-research": {
+    "password_assignment": 1
+   },
+   "md-compute": {
+    "secret_assignment": 1
+   },
+   "md-cron.d": {
+    "password_assignment": 1
+   },
+   "md-custom-connectors": {
+    "bearer_token": 1
+   },
+   "md-custom-skills": {
+    "password_assignment": 2
+   },
+   "md-cute-city-wiring": {
+    "password_assignment": 3
+   },
+   "md-cutecity-git": {
+    "secret_assignment": 1
+   },
+   "md-cutecity-mcp": {
+    "bearer_token": 1
+   },
+   "md-cutecity-recovery": {
+    "secret_assignment": 1
+   },
+   "md-email": {
+    "github_token": 1,
+    "huggingface_token": 11,
+    "jwt": 94,
+    "openai_key": 1,
+    "password_assignment": 24,
+    "secret_assignment": 9
+   },
+   "md-estate-backup": {
+    "openai_key": 2
+   },
+   "md-exocortex": {
+    "secret_assignment": 1
+   },
+   "md-factory-takeover-2026-11-24": {
+    "bearer_token": 1,
+    "password_assignment": 3
+   },
+   "md-falkordb-prac": {
+    "password_assignment": 1
+   },
+   "md-fossil": {
+    "password_assignment": 4,
+    "secret_assignment": 1
+   },
+   "md-fossil-pm": {
+    "password_assignment": 4,
+    "secret_assignment": 1
+   },
+   "md-full-throttle": {
+    "password_assignment": 1
+   },
+   "md-gemini-haul": {
+    "openai_key": 2,
+    "secret_assignment": 8
+   },
+   "md-github-repo-copy": {
+    "secret_assignment": 4
+   },
+   "md-go50-lab": {
+    "openai_key": 1,
+    "secret_assignment": 4
+   },
+   "md-graph-recalibration": {
+    "secret_assignment": 1
+   },
+   "md-grok-workspace-2026-11-20": {
+    "secret_assignment": 3
+   },
+   "md-grok-workspace-read": {
+    "password_assignment": 1,
+    "secret_assignment": 3
+   },
+   "md-hypertimeline": {
+    "bearer_token": 2,
+    "huggingface_token": 4,
+    "password_assignment": 18,
+    "secret_assignment": 2
+   },
+   "md-inbox-zero-2026-11-18": {
+    "bearer_token": 1,
+    "secret_assignment": 17
+   },
+   "md-intendant-src": {
+    "password_assignment": 1,
+    "secret_assignment": 1
+   },
+   "md-kimi-40-wide": {
+    "secret_assignment": 3
+   },
+   "md-local-embed": {
+    "secret_assignment": 4
+   },
+   "md-luci2ota-build": {
+    "password_assignment": 8
+   },
+   "md-lucidota-ecosystem-map": {
+    "aws_access_key": 10,
+    "bearer_token": 9,
+    "cloudflare_token": 2,
+    "credential_surrogate": 1,
+    "github_token": 7,
+    "openai_key": 103,
+    "password_assignment": 226,
+    "secret_assignment": 350,
+    "slack_token": 2
+   },
+   "md-mfspx-ingest-2026-11-27": {
+    "secret_assignment": 4
+   },
+   "md-muse-research-extract": {
+    "password_assignment": 2
+   },
+   "md-northernstrike-search": {
+    "password_assignment": 1
+   },
+   "md-notion-extension": {
+    "openai_key": 2
+   },
+   "md-notion-org": {
+    "aws_access_key": 2,
+    "bearer_token": 2,
+    "secret_assignment": 20
+   },
+   "md-phone-agent": {
+    "secret_assignment": 4
+   },
+   "md-pouw-mesh": {
+    "secret_assignment": 1
+   },
+   "md-proactivity": {
+    "github_token": 6,
+    "huggingface_token": 2
+   },
+   "md-q6-checkpoint-work": {
+    "password_assignment": 32
+   },
+   "md-recovery": {
+    "password_assignment": 1
+   },
+   "md-reddit-finds": {
+    "secret_assignment": 3
+   },
+   "md-repomix": {
+    "aws_access_key": 2,
+    "bearer_token": 2,
+    "cloudflare_token": 1,
+    "credential_surrogate": 1,
+    "openai_key": 23,
+    "password_assignment": 41,
+    "secret_assignment": 39,
+    "slack_token": 1
+   },
+   "md-repomix-github-2026-11-20": {
+    "secret_assignment": 14
+   },
+   "md-research": {
+    "aws_access_key": 1,
+    "openai_key": 1,
+    "password_assignment": 4,
+    "secret_assignment": 40
+   },
+   "md-research_notes": {
+    "password_assignment": 1
+   },
+   "md-restored": {
+    "bearer_token": 15,
+    "google_api_key": 4,
+    "openai_key": 2,
+    "password_assignment": 7,
+    "secret_assignment": 4
+   },
+   "md-sandbox": {
+    "password_assignment": 16
+   },
+   "md-side-chat-exports-oct05-13": {
+    "blinkinbox_key": 1,
+    "cloudflare_token": 5,
+    "github_token": 1,
+    "openai_key": 2,
+    "password_assignment": 9,
+    "secret_assignment": 3
+   },
+   "md-skidz-art173-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-art177-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-bundle12-scratch": {
+    "password_assignment": 6
+   },
+   "md-skidz-deploy-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-epic4-fix": {
+    "password_assignment": 3
+   },
+   "md-skidz-f16-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-hud-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-release-closure": {
+    "password_assignment": 3
+   },
+   "md-skidz-sheetfour-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-wo1718-scratch": {
+    "password_assignment": 3
+   },
+   "md-skidz-wt-corners": {
+    "password_assignment": 3
+   },
+   "md-skill-archive": {
+    "secret_assignment": 1
+   },
+   "md-snapshots": {
+    "password_assignment": 7
+   },
+   "md-sun-eater": {
+    "bearer_token": 4,
+    "github_token": 1,
+    "password_assignment": 14,
+    "secret_assignment": 30
+   },
+   "md-sweep-memory": {
+    "bearer_token": 4,
+    "blinkinbox_key": 1,
+    "cloudflare_token": 3,
+    "jwt": 1,
+    "nvidia_key": 1,
+    "openai_key": 2,
+    "password_assignment": 9,
+    "secret_assignment": 5
+   },
+   "md-tentacle-corp": {
+    "password_assignment": 1
+   },
+   "md-tmp-drive-v2": {
+    "password_assignment": 5
+   },
+   "md-translink-repeater": {
+    "secret_assignment": 1
+   },
+   "md-wiring-audit": {
+    "password_assignment": 1,
+    "secret_assignment": 3
+   },
+   "md-wreck-teardown": {
+    "secret_assignment": 1
+   },
+   "md-your_files": {
+    "openai_key": 1
+   },
+   "musedb-staging": {
+    "password_assignment": 1
+   },
+   "proof-ledger": {
+    "github_token": 3,
+    "password_assignment": 9
+   },
+   "rea-vibe-churn": {
+    "password_assignment": 10
+   },
+   "side-chat-items": {
+    "aws_access_key": 15,
+    "bearer_token": 8,
+    "blinkinbox_key": 5,
+    "cloudflare_token": 74,
+    "github_token": 29,
+    "jwt": 5,
+    "openai_key": 34,
+    "password_assignment": 54,
+    "secret_assignment": 58,
+    "slack_token": 15
+   },
+   "skidz-docs": {
+    "password_assignment": 2
+   },
+   "skidz-release": {
+    "jwt": 20
+   },
+   "skidz-repo-md": {
+    "password_assignment": 1
+   }
+  },
+  "dump_records": 3016,
+  "total_hits": 3299
+ },
+ "sources_from_run_log": {
+  "agent-workdir": {
+   "dupes": 0,
+   "rows_stored": 72826
+  },
+  "books": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "chat-export-pages": {
+   "dupes": 0,
+   "rows_stored": 863
+  },
+  "cybench-trajectories": {
+   "dupes": 0,
+   "rows_stored": 190
+  },
+  "eventd-outbox": {
+   "dupes": 0,
+   "rows_stored": 67299
+  },
+  "exchange-records": {
+   "dupes": 0,
+   "rows_stored": 1167
+  },
+  "exploitbench-v8": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "falsification-adversarial": {
+   "dupes": 0,
+   "rows_stored": 24
+  },
+  "falsification-compute": {
+   "dupes": 0,
+   "rows_stored": 276
+  },
+  "full-send-receipts": {
+   "dupes": 0,
+   "rows_stored": 211
+  },
+  "gta2-rebuild": {
+   "dupes": 0,
+   "rows_stored": 38
+  },
+  "hypertimeline-inputs": {
+   "dupes": 0,
+   "rows_stored": 58603
+  },
+  "louisiana-receipts": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "main-chat-slice": {
+   "dupes": 0,
+   "rows_stored": 3655
+  },
+  "md-.backup-staging": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.cargo-target-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.content-migrations": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.jarvis": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.local": {
+   "dupes": 0,
+   "rows_stored": 42
+  },
+  "md-.npm-global": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.pdfenv": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.playwright-browsers": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.probetmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.pytest-venv": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.rt5-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.scratch": {
+   "dupes": 0,
+   "rows_stored": 82
+  },
+  "md-.scratch-S3": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.scratch-exec-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.sl-stage": {
+   "dupes": 0,
+   "rows_stored": 25
+  },
+  "md-.spawn-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.spawn-test2": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.spawn-test3": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-backup": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-.tmp-census-hook113": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-exchange-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-gate": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-geppetto": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-hook-d13": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-hook115": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-id3": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-m06": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-m08": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-m11": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-mneme": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-rail-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-rt3": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-vitest": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tmp-w20": {
+   "dupes": 0,
+   "rows_stored": 40
+  },
+  "md-.tmp-wo09": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-.tools": {
+   "dupes": 0,
+   "rows_stored": 481
+  },
+  "md-.ytlib": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-ENDOSYMBIOSIS": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-OPERATION-2501": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-OPERATION-LOST-AND-FOUND": {
+   "dupes": 0,
+   "rows_stored": 23
+  },
+  "md-OPERATION-LOUISIANA": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-OPERATION-MIRROR": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-OPERATION-NEPOTISM": {
+   "dupes": 0,
+   "rows_stored": 3304
+  },
+  "md-OPERATION-SILK-HAT": {
+   "dupes": 0,
+   "rows_stored": 3331
+  },
+  "md-STYLE_GUIDES": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-_archive": {
+   "dupes": 0,
+   "rows_stored": 88
+  },
+  "md-_repair-scratch": {
+   "dupes": 0,
+   "rows_stored": 560
+  },
+  "md-abolish-bureaucracy": {
+   "dupes": 0,
+   "rows_stored": 120
+  },
+  "md-absurd-leadtime": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-access-tech": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-acquisition-audit-2026-11-27": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-adhkey": {
+   "dupes": 0,
+   "rows_stored": 27
+  },
+  "md-adversarial": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-adversarial-loop": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-adversarial-review": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-agent-traces": {
+   "dupes": 0,
+   "rows_stored": 181
+  },
+  "md-ai-agent-systems": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-ai-dump-papers": {
+   "dupes": 0,
+   "rows_stored": 24
+  },
+  "md-ai-resources-orchestration": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-aiagentos-src": {
+   "dupes": 0,
+   "rows_stored": 116
+  },
+  "md-airdrop-staging": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-all-source-zip": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-apk-build": {
+   "dupes": 0,
+   "rows_stored": 37
+  },
+  "md-apploop-probe": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-apploop-wiring": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-arcgis-search": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-archive-pipeline": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-art-studio-kanban": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-asymmetric-engine": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-atlas-mapping": {
+   "dupes": 0,
+   "rows_stored": 58
+  },
+  "md-atop-source": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-audit-bundle-2026-11-26": {
+   "dupes": 0,
+   "rows_stored": 1172
+  },
+  "md-audit-snapshot-2026-12-03": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-auditor-findings-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 16
+  },
+  "md-avatars": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-aws-burn": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-b1-drift-controls": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-b1-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-babel": {
+   "dupes": 0,
+   "rows_stored": 19
+  },
+  "md-backup-2026-11-24": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-backups-20261129": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-batch-compile": {
+   "dupes": 0,
+   "rows_stored": 138
+  },
+  "md-bc-ai-dossier": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-bedrock": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-bedrock-ii": {
+   "dupes": 0,
+   "rows_stored": 35
+  },
+  "md-bench-amem": {
+   "dupes": 0,
+   "rows_stored": 34
+  },
+  "md-bike-app": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-bin": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-blind-repeat-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-blinkinbox-webhook": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-briefing-gen": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-briefings": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-browser_downloads": {
+   "dupes": 0,
+   "rows_stored": 82
+  },
+  "md-browser_products": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-brutal-audit-round4": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-build-delivery-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 1500
+  },
+  "md-c253": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-cancan-broads": {
+   "dupes": 0,
+   "rows_stored": 17
+  },
+  "md-canon": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-canswer": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-capability-registry": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-casework-finish": {
+   "dupes": 0,
+   "rows_stored": 674
+  },
+  "md-cash-on-hand": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-cctc-may-package": {
+   "dupes": 0,
+   "rows_stored": 20
+  },
+  "md-chat-bpd": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-chat-exports": {
+   "dupes": 0,
+   "rows_stored": 304
+  },
+  "md-chat-ingest": {
+   "dupes": 0,
+   "rows_stored": 6290
+  },
+  "md-chatclean-inspect": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-chatgpt-import": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-checkpoint-vault": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-chimney-10x": {
+   "dupes": 0,
+   "rows_stored": 21
+  },
+  "md-ci-fix": {
+   "dupes": 0,
+   "rows_stored": 56
+  },
+  "md-cibc-dispute": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-city": {
+   "dupes": 0,
+   "rows_stored": 22
+  },
+  "md-city-1": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-city-os-backup-2026-11-19": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-consolidation60-scratch": {
+   "dupes": 0,
+   "rows_stored": 72
+  },
+  "md-civic-f15-record-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-f18-export": {
+   "dupes": 0,
+   "rows_stored": 36
+  },
+  "md-civic-f18-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-f20-export": {
+   "dupes": 0,
+   "rows_stored": 40
+  },
+  "md-civic-f20-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-f21-export": {
+   "dupes": 0,
+   "rows_stored": 42
+  },
+  "md-civic-f21-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-f22-export": {
+   "dupes": 0,
+   "rows_stored": 42
+  },
+  "md-civic-fu10-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-civic-fu15-export": {
+   "dupes": 0,
+   "rows_stored": 36
+  },
+  "md-civic-fu15-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-fu16-export": {
+   "dupes": 0,
+   "rows_stored": 33
+  },
+  "md-civic-fu19-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-civic-os": {
+   "dupes": 0,
+   "rows_stored": 53
+  },
+  "md-civic-os-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-civic-os-skin-export": {
+   "dupes": 0,
+   "rows_stored": 25
+  },
+  "md-civic-os-wt-f7": {
+   "dupes": 0,
+   "rows_stored": 27
+  },
+  "md-civic-recovery-scratch": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-civic-refresh2-export": {
+   "dupes": 0,
+   "rows_stored": 47
+  },
+  "md-civic-refresh2-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-civic-skin-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-clarify-gate": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-claude-og-read": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-cleanroom-handoff-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 103
+  },
+  "md-cleanroom-kit-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 472
+  },
+  "md-cleanup-archive-2026-11-20": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-cleo-iris-art": {
+   "dupes": 0,
+   "rows_stored": 62
+  },
+  "md-close-shit": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-cloud-service": {
+   "dupes": 0,
+   "rows_stored": 97
+  },
+  "md-cloudflare-map": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-cloudflare-monetization": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-cloudflare-os-research": {
+   "dupes": 0,
+   "rows_stored": 26
+  },
+  "md-coal-harbour-cute-city": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-competitive-landscape": {
+   "dupes": 0,
+   "rows_stored": 31
+  },
+  "md-compute": {
+   "dupes": 0,
+   "rows_stored": 8738
+  },
+  "md-constitution": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-contract-bootstrap": {
+   "dupes": 0,
+   "rows_stored": 217
+  },
+  "md-convergence-15": {
+   "dupes": 0,
+   "rows_stored": 32
+  },
+  "md-council": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-crate-scout": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-crates-ferry-inbound": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-crates-ferry-inbound-wreck": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-cratesio-test-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-critiques": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-cron.d": {
+   "dupes": 0,
+   "rows_stored": 97
+  },
+  "md-cross-ai-report": {
+   "dupes": 0,
+   "rows_stored": 114
+  },
+  "md-ctcc-router": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-custom-connectors": {
+   "dupes": 0,
+   "rows_stored": 31
+  },
+  "md-custom-skills": {
+   "dupes": 0,
+   "rows_stored": 269
+  },
+  "md-cute-city-business-pdfs": {
+   "dupes": 0,
+   "rows_stored": 45
+  },
+  "md-cute-city-editorial-profile": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-cute-city-geospatial": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-cute-city-investor-pdf": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-cute-city-wiring": {
+   "dupes": 0,
+   "rows_stored": 122
+  },
+  "md-cutecity": {
+   "dupes": 0,
+   "rows_stored": 66
+  },
+  "md-cutecity-auth-fix": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-cutecity-gis-10-10": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-cutecity-git": {
+   "dupes": 0,
+   "rows_stored": 345
+  },
+  "md-cutecity-mcp": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-cutecity-production": {
+   "dupes": 0,
+   "rows_stored": 485
+  },
+  "md-cutecity-rebuild": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-cutecity-recovery": {
+   "dupes": 0,
+   "rows_stored": 338
+  },
+  "md-cutecity-restore": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-cutecity-slackbot": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-cutecity-worker": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-d3-scratch": {
+   "dupes": 0,
+   "rows_stored": 120
+  },
+  "md-dashboard": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-db-backup-2026-11-23": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-db-census-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-dbos-verdict": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-deal-watch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-decide-auditor": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-deepmind-dossier": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-deepmind-polaris": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-deepseek-export": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-deepseek-usage": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-depenaudit": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-design-lineage": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-dev-graph": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-dev-loop-checker": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-dialed-in": {
+   "dupes": 0,
+   "rows_stored": 42
+  },
+  "md-dirty-work-parts": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-disk-offload-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-dispatch-fabric": {
+   "dupes": 0,
+   "rows_stored": 26
+  },
+  "md-docker-static": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-doctrine": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-doctrine-backups": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-doggystyle-gitlab-fetch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-donto-src": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-dossier-batches": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-dossier-methodology": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-dossiers": {
+   "dupes": 0,
+   "rows_stored": 100
+  },
+  "md-dream-eval": {
+   "dupes": 0,
+   "rows_stored": 19
+  },
+  "md-drive-archive-check": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-drive-archive-embed": {
+   "dupes": 0,
+   "rows_stored": 86
+  },
+  "md-drive-audit-inbound": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-drive-legacy": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-drive-legacy-tmp": {
+   "dupes": 0,
+   "rows_stored": 17
+  },
+  "md-drive-map": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-drive-ocr": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-drive-restoration": {
+   "dupes": 0,
+   "rows_stored": 16
+  },
+  "md-drive-safer": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-drive-zipscan": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-dspy-pilot": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-e8-verify": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ecosystem-package": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-email": {
+   "dupes": 0,
+   "rows_stored": 11233
+  },
+  "md-email-watch": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-emd04-home": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-empirical-fitness": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-entity-graph": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-estate-backup": {
+   "dupes": 0,
+   "rows_stored": 14
+  },
+  "md-estate-tools": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-eval": {
+   "dupes": 0,
+   "rows_stored": 33
+  },
+  "md-eventd": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-evidence-desk-v03": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-evidence-index": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-exchange-rs": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-exchange-v074-wt": {
+   "dupes": 0,
+   "rows_stored": 48
+  },
+  "md-exec-probe": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-exocortex": {
+   "dupes": 0,
+   "rows_stored": 140
+  },
+  "md-export-2026-12-03": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-exports": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-exposure-census": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-factory-engine": {
+   "dupes": 0,
+   "rows_stored": 1710
+  },
+  "md-factory-engine-bench": {
+   "dupes": 0,
+   "rows_stored": 1333
+  },
+  "md-factory-remediator": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-factory-takeover-2026-11-24": {
+   "dupes": 0,
+   "rows_stored": 1637
+  },
+  "md-falkordb-local": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-falkordb-prac": {
+   "dupes": 0,
+   "rows_stored": 227
+  },
+  "md-fb-durable": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-feature-request": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-feed": {
+   "dupes": 0,
+   "rows_stored": 386
+  },
+  "md-file-versions": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-filtertest": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-find-percyphon-scratch": {
+   "dupes": 0,
+   "rows_stored": 20
+  },
+  "md-fonts": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-foremerge-vs-wreck": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-forensic-turn5": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-forensic-verdict-audit": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-forensics": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-forks": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-form-dig": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-forreview-audit": {
+   "dupes": 0,
+   "rows_stored": 12
+  },
+  "md-fossil": {
+   "dupes": 0,
+   "rows_stored": 113
+  },
+  "md-fossil-pm": {
+   "dupes": 0,
+   "rows_stored": 117
+  },
+  "md-fourthwheel": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-fraud-treelite": {
+   "dupes": 0,
+   "rows_stored": 34
+  },
+  "md-free-compute-fabric": {
+   "dupes": 0,
+   "rows_stored": 39
+  },
+  "md-free-stack": {
+   "dupes": 0,
+   "rows_stored": 49
+  },
+  "md-freestack": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-friends-graph": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-full-build-rfc": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-full-report-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-full-send": {
+   "dupes": 0,
+   "rows_stored": 1094
+  },
+  "md-full-take": {
+   "dupes": 0,
+   "rows_stored": 216
+  },
+  "md-full-throttle": {
+   "dupes": 0,
+   "rows_stored": 329
+  },
+  "md-gacm-teardown": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-gap-boot-004": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-gate4-scratch": {
+   "dupes": 0,
+   "rows_stored": 189
+  },
+  "md-gate4-work": {
+   "dupes": 0,
+   "rows_stored": 975
+  },
+  "md-gate5-independence": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-gem-loop-02": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-gemini-haul": {
+   "dupes": 0,
+   "rows_stored": 53
+  },
+  "md-gemini-shares": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-gemini-usage": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-geppetto-additive-annex-2026-12-04": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-geppetto-attacks": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-geppetto-audit-scratch": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-gig-research": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-gis": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-git-push-2026-12-03": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-github-backup-2026-11-29": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-github-backup-2026-12-04": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-github-push": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-github-repo-copy": {
+   "dupes": 0,
+   "rows_stored": 1655
+  },
+  "md-github-sync": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-glow-corpus": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-gmail-sweep": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-go-ahead-sweep": {
+   "dupes": 0,
+   "rows_stored": 26
+  },
+  "md-go50-attack": {
+   "dupes": 0,
+   "rows_stored": 132
+  },
+  "md-go50-gbnf": {
+   "dupes": 0,
+   "rows_stored": 107
+  },
+  "md-go50-lab": {
+   "dupes": 0,
+   "rows_stored": 262
+  },
+  "md-goals": {
+   "dupes": 0,
+   "rows_stored": 42
+  },
+  "md-gonzo-annex": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-governor": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-graph-fabric": {
+   "dupes": 0,
+   "rows_stored": 21
+  },
+  "md-graph-memory": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-graph-os-functions": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-graph-recalibration": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-graphs": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-greatest-aggregation": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-greenpak-restore": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-grok-workspace-2026-11-20": {
+   "dupes": 0,
+   "rows_stored": 87
+  },
+  "md-grok-workspace-read": {
+   "dupes": 0,
+   "rows_stored": 93
+  },
+  "md-growth-agency": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-gta2-backup-staging": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-guards-acquisition": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-hackathon-env": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-hackathons-2026": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-hardware-hunt": {
+   "dupes": 0,
+   "rows_stored": 22
+  },
+  "md-heartbeat": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-heresy-ledger": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-hooks": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-hypertimeline": {
+   "dupes": 0,
+   "rows_stored": 1130
+  },
+  "md-hypertimeline-analysis-2026-11-27": {
+   "dupes": 0,
+   "rows_stored": 29
+  },
+  "md-hypertimeline-app": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-hypertimeline-audit-2026-11-19": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-hypertimeline-projection": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-hypertimeline-repairs": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-hypertimeline-restore-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-hypertimeline-restored": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-idea-register": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-identity-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-imagine_media": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-inbox-zero-2026-11-18": {
+   "dupes": 0,
+   "rows_stored": 114
+  },
+  "md-inc-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-incidents": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-indy-reads": {
+   "dupes": 0,
+   "rows_stored": 38
+  },
+  "md-inference-burn": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-inference-discovery": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-ingest-etl": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-ingest-etl-chimney10x": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-ingest-etl-chimney10x-e10": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-ingest-etl-chimney10x-e3": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-ingest-etl-chimney10x-e4": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-ingest-etl-chimney10x-e8": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-ingest-etl-chimney10x-ebclose": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-innovate-bc-microgrant": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-intendant-src": {
+   "dupes": 0,
+   "rows_stored": 181
+  },
+  "md-interview-prep": {
+   "dupes": 0,
+   "rows_stored": 12
+  },
+  "md-investigative": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-investor-pack": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-its11": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-job-applications": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-job-hunt-100": {
+   "dupes": 0,
+   "rows_stored": 12
+  },
+  "md-job-pipeline": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-jobs": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-june-estate-recovery": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-kaggle-overnight": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-kaggle-qwen": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-kanban": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-karp-analysis": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-kernel-bench": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-key-bundle": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-keys": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-kimi-40-wide": {
+   "dupes": 0,
+   "rows_stored": 64
+  },
+  "md-krampus-express": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-ktcp": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-lane1-waves0-1": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-lanectl": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-laptop-hunt": {
+   "dupes": 0,
+   "rows_stored": 21
+  },
+  "md-ledger-anchors": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ledger-backup": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ledger-graph": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-ledger-repair": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-ledger-rs": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-ledger-upgrade": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-legal-authority-system": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-legallibrary-organelle": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-leverage-framework": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-licence-census": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-lifeboat": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lifeboat-attach": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lifeboat-attach-00003": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lifeboat-out": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lifeboat-send": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lifelog": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-litebox": {
+   "dupes": 0,
+   "rows_stored": 20
+  },
+  "md-litebox-organelle-host": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-little-people": {
+   "dupes": 0,
+   "rows_stored": 22
+  },
+  "md-littlebit-moe": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-littlebit-qat": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-littlebit-run": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-littlebit-upstream": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-local-ai": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-local-embed": {
+   "dupes": 0,
+   "rows_stored": 153
+  },
+  "md-logs": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-long-mixed-dong-drum": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-longtail": {
+   "dupes": 0,
+   "rows_stored": 50
+  },
+  "md-lost-tech": {
+   "dupes": 0,
+   "rows_stored": 389
+  },
+  "md-lowland": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ls-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-luci-rfc": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-luci2ota-audit": {
+   "dupes": 0,
+   "rows_stored": 153
+  },
+  "md-luci2ota-build": {
+   "dupes": 0,
+   "rows_stored": 355
+  },
+  "md-luci2ota-node": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-luci2ota-target": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-luci2ota-target2": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-lucidota-boot": {
+   "dupes": 0,
+   "rows_stored": 260
+  },
+  "md-lucidota-build": {
+   "dupes": 0,
+   "rows_stored": 23
+  },
+  "md-lucidota-core": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-lucidota-core-recovery": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-lucidota-early-history": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-lucidota-ecosystem-map": {
+   "dupes": 0,
+   "rows_stored": 684
+  },
+  "md-lucidota-ecosystem-rfc": {
+   "dupes": 0,
+   "rows_stored": 17
+  },
+  "md-lucidota-flows": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-lucidota-health-2026-10-27": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-lucidota-rfc": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-lucidota-security-wired": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-lucidota-suite-zip": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-m75q-server": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-managestrata-audit": {
+   "dupes": 0,
+   "rows_stored": 19
+  },
+  "md-manowar": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-manualforge": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-marketplace": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-marketplace-free-pc": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-master-inventory": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-master-scaffold": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-matrix-server": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-mcp-fabric": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-mcp-servers": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-mcp-vending-machine": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-mem0-import": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-mem0-manual": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-memory": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-memory-constitution": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-memory-system": {
+   "dupes": 0,
+   "rows_stored": 161
+  },
+  "md-memory-system-fix6-before": {
+   "dupes": 0,
+   "rows_stored": 45
+  },
+  "md-memory-system-fix7-before": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-memory-work-audit": {
+   "dupes": 0,
+   "rows_stored": 28
+  },
+  "md-metrics": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-mfspx-ingest-2026-11-27": {
+   "dupes": 0,
+   "rows_stored": 1825
+  },
+  "md-mfspxz-github-app": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-mi350p-hustle": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-mike-pack": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-mneme-run": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-model-behavior": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-models": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-mongo-atlas": {
+   "dupes": 0,
+   "rows_stored": 13
+  },
+  "md-muse-break-dossier": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-muse-mail": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-muse-research-extract": {
+   "dupes": 0,
+   "rows_stored": 62
+  },
+  "md-n0t-aMuseD-audit": {
+   "dupes": 0,
+   "rows_stored": 199
+  },
+  "md-nemotron-agent": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-nibvok-comparison": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-nim-revival": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-northernstrike-search": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-notebook-audit": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-noter": {
+   "dupes": 0,
+   "rows_stored": 17
+  },
+  "md-noter-forensic": {
+   "dupes": 0,
+   "rows_stored": 21
+  },
+  "md-notion-appeal": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-notion-board": {
+   "dupes": 0,
+   "rows_stored": 48
+  },
+  "md-notion-extension": {
+   "dupes": 0,
+   "rows_stored": 38
+  },
+  "md-notion-org": {
+   "dupes": 0,
+   "rows_stored": 257
+  },
+  "md-nova-teardown": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-nura-tb300fu": {
+   "dupes": 0,
+   "rows_stored": 185
+  },
+  "md-nvidia-usage": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-objectives": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-observations": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-odin-map": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-offload": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-onboarding_tour": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ontology": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-open-ontology": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-openrouter-usage": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-operation-1614": {
+   "dupes": 0,
+   "rows_stored": 28
+  },
+  "md-operation-ix": {
+   "dupes": 0,
+   "rows_stored": 197
+  },
+  "md-operation-mitochondria": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-operation-salvage": {
+   "dupes": 0,
+   "rows_stored": 18
+  },
+  "md-oracle-signup": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-orchestration": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-organelle": {
+   "dupes": 0,
+   "rows_stored": 1125
+  },
+  "md-organelle-decomposition": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-organelles": {
+   "dupes": 0,
+   "rows_stored": 97
+  },
+  "md-organeyes": {
+   "dupes": 0,
+   "rows_stored": 328
+  },
+  "md-organeyes-machine": {
+   "dupes": 0,
+   "rows_stored": 305
+  },
+  "md-organeyes-oneshot": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-osint-mcp": {
+   "dupes": 0,
+   "rows_stored": 18
+  },
+  "md-ouroboros": {
+   "dupes": 0,
+   "rows_stored": 23
+  },
+  "md-outreach-12": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ovh-deep-dive": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-pain-graph": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-palantour-read": {
+   "dupes": 0,
+   "rows_stored": 16
+  },
+  "md-panopticon": {
+   "dupes": 0,
+   "rows_stored": 238
+  },
+  "md-park-send-wreck": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-parking-apk": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-pass58-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-pattern-analysis-10x": {
+   "dupes": 0,
+   "rows_stored": 96
+  },
+  "md-pattern-organelle-programme": {
+   "dupes": 0,
+   "rows_stored": 59
+  },
+  "md-pdf-diff": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-percyphon-roster": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-phone-agent": {
+   "dupes": 0,
+   "rows_stored": 129
+  },
+  "md-phone-defense": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-pipe-wave-work": {
+   "dupes": 0,
+   "rows_stored": 147
+  },
+  "md-pkgmgr-backup": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-podcasts": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-polaris-rating": {
+   "dupes": 0,
+   "rows_stored": 29
+  },
+  "md-policy-census": {
+   "dupes": 0,
+   "rows_stored": 12
+  },
+  "md-polymath-discovery": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-polymath-factory": {
+   "dupes": 0,
+   "rows_stored": 679
+  },
+  "md-polymath-naturalistic": {
+   "dupes": 0,
+   "rows_stored": 25
+  },
+  "md-ponytrack": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-ponytrack-android": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-pouw-mesh": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-praxis-janitor": {
+   "dupes": 0,
+   "rows_stored": 18
+  },
+  "md-predator-decoder": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-predatory-mapping": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-privacy-working-paper": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-proactivity": {
+   "dupes": 0,
+   "rows_stored": 107
+  },
+  "md-proactivity-prep": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-profile-images": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-proof-debt-closure": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-proof-ledger": {
+   "dupes": 0,
+   "rows_stored": 19
+  },
+  "md-proof-ledger-1795738370": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-proof-ledger-1795740924": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-proof-ledger-1795747900": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-proof-ledger-1795758840": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-proof-ledger-1795769751": {
+   "dupes": 0,
+   "rows_stored": 15
+  },
+  "md-pt-crypto-dive": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-pt-oracle-harness-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-pytest-tmp": {
+   "dupes": 0,
+   "rows_stored": 84
+  },
+  "md-q6-checkpoint-work": {
+   "dupes": 0,
+   "rows_stored": 1853
+  },
+  "md-quarantine": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-rea-lab": {
+   "dupes": 0,
+   "rows_stored": 32
+  },
+  "md-receipt-standard": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-recovery": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-red-queen": {
+   "dupes": 0,
+   "rows_stored": 20
+  },
+  "md-reddit-finds": {
+   "dupes": 0,
+   "rows_stored": 27
+  },
+  "md-registry-restoration": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-relnotes": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-repair-terminator-fix-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-repo-map": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-repo-triage": {
+   "dupes": 0,
+   "rows_stored": 53
+  },
+  "md-repomix": {
+   "dupes": 0,
+   "rows_stored": 81
+  },
+  "md-repomix-github-2026-11-20": {
+   "dupes": 0,
+   "rows_stored": 4172
+  },
+  "md-research": {
+   "dupes": 0,
+   "rows_stored": 566
+  },
+  "md-research-ix-infra": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-research_notes": {
+   "dupes": 0,
+   "rows_stored": 346
+  },
+  "md-restoration-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-restore-proof-2026-11-24": {
+   "dupes": 0,
+   "rows_stored": 57
+  },
+  "md-restored": {
+   "dupes": 0,
+   "rows_stored": 26635
+  },
+  "md-reticulum-research": {
+   "dupes": 0,
+   "rows_stored": 35
+  },
+  "md-review-zip-2026-12-01": {
+   "dupes": 0,
+   "rows_stored": 421
+  },
+  "md-rfc": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-rfc-cm-001": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-rfc-feasibility": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-richmond-launchpad": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-rogers-dispute": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-rt2-probes": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-rust-audit": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-rustc-test": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-saas-targets": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-saas-wreck": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-safe-free-driver-staging": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-safe-free-live": {
+   "dupes": 0,
+   "rows_stored": 109
+  },
+  "md-sandbox": {
+   "dupes": 0,
+   "rows_stored": 2017
+  },
+  "md-scheduler": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-scorched-cache": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-scram-build": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-scratch-ea": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-scratch-f04-mutants": {
+   "dupes": 0,
+   "rows_stored": 31
+  },
+  "md-scratch-rt4": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-scratch-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-sdkdl": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-secretary": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-security": {
+   "dupes": 0,
+   "rows_stored": 48
+  },
+  "md-security-repair-blahaj": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-self_improvement": {
+   "dupes": 0,
+   "rows_stored": 1953
+  },
+  "md-sessions": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-shambhala": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-shambhala-dig": {
+   "dupes": 0,
+   "rows_stored": 36
+  },
+  "md-shambhala-ingest": {
+   "dupes": 0,
+   "rows_stored": 36
+  },
+  "md-shambhala-original": {
+   "dupes": 0,
+   "rows_stored": 33
+  },
+  "md-shambhala-review2-17": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-shambhala-wt-c2b": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-side-chat-exports-oct05-13": {
+   "dupes": 0,
+   "rows_stored": 58
+  },
+  "md-sidecar-lookup-2026-12-03": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-signboard": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-signup-assist": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-sitg": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-skidz": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-skidz-a1-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-aggro-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art-gen": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-art-parts": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art-scratch": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-skidz-art-spec": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-skidz-art021-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art022-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art023-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art024-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art025-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art026-audit": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art026-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art027-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art028-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art029-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art030-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art031-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art032-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art033-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art034-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art035-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art036-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art037-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art038-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art039-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art040-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art041-completion-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art041-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art042-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art043-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art044-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art045-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art046-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art047-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art048-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art049-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art050-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art051-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art052-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art053-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art054-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art055-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art056-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art057-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art058-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art059-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art060-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art061-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art062-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art063-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art064-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art065-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art066-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art067-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art068-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art069-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art070-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art071-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art072-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art073-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art074-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art075-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art076-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art077-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art078-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art079-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art080-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art081-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art082-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art083-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art084-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art085-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art086-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art087-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art088-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art089-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art090-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art091-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art092-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art093-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art094-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art095-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art095-sigrepair-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art096-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art097-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art098-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art099-completion-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art099-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art100-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art101-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art102-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art103-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art104-completion-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art104-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art105-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art106-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art107-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art108-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art109-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art110-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art111-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art112-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art113-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art114-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art115-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art116-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art117-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art118-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art119-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art120-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art121-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art122-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art123-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art124-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art125-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art126-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art127-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art128-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art129-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art130-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art131-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art132-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art133-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art134-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art135-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art136-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art137-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art138-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art139-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art140-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art141-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art142-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art143-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art143-sigverify-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art144-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art145-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art146-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art147-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art148-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art149-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art150-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art151-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art152-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art153-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art154-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art155-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art156-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art157-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art158-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art159-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art160-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art161-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art162-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art163-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art164-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art165-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art166-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art167-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art168-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art169-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art170-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art171-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art172-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art173-scratch": {
+   "dupes": 0,
+   "rows_stored": 580
+  },
+  "md-skidz-art174-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art175-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art176-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art177-scratch": {
+   "dupes": 0,
+   "rows_stored": 584
+  },
+  "md-skidz-art178-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art179-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art180-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art181-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art182-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art183-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art184-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art185-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art186-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art187-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art188-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art189-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art190-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art191-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art192-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art193-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art194-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art195-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-art196-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art197-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art198-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-art199-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-bathhouse-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-blackscreen-scratch": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-skidz-budgetdial-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-bundle10-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-bundle12-scratch": {
+   "dupes": 0,
+   "rows_stored": 638
+  },
+  "md-skidz-bundle7-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-bundle8-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-bundle9-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-camera-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-cast-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-census-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-cityrecords-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-closure14-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-closure17-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-consolidation-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-corners-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-credits-repair-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-deadframe-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-deathprobe-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-debug-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-density-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-deploy-scratch": {
+   "dupes": 0,
+   "rows_stored": 461
+  },
+  "md-skidz-dialsheet-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-epic4-fix": {
+   "dupes": 0,
+   "rows_stored": 614
+  },
+  "md-skidz-explorer-route-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-f02-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-f13-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-f15-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-f16-scratch": {
+   "dupes": 0,
+   "rows_stored": 393
+  },
+  "md-skidz-frame-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-gtfs-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-helijet-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-hud-scratch": {
+   "dupes": 0,
+   "rows_stored": 450
+  },
+  "md-skidz-index-hygiene-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-integration-parks-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-integration-parks055-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-jobs-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-jobsdials-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-journal-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-journalfit-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-live-defect-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-mobile-controls-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-npc-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-parks-gap-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-parksurvey-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass100-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass101-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass102-scratch": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-skidz-pass103-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass104-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass105-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass106-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass107-scratch": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-skidz-pass108-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass109-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass110-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass111-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass112-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass113-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass114-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass115-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass117-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass118-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass119-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass120-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass121-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass122-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass123-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass124-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass125-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass126-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass128-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass136-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass146-verify": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass19-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass43-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass45-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass46-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass48-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass6-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass69-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass77-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass78-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass80-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass85-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass86-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass87-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass88-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass89-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass90-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-pass92-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass93-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass94-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass96-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass97-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-pass98-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-pass99-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-play-host": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-playtest-scratch": {
+   "dupes": 0,
+   "rows_stored": 5
+  },
+  "md-skidz-popups-scratch": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-skidz-registry-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-release-closure": {
+   "dupes": 0,
+   "rows_stored": 606
+  },
+  "md-skidz-renderer-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-rides-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-session-one-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-session-two-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-sewers-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-sheetfour-scratch": {
+   "dupes": 0,
+   "rows_stored": 372
+  },
+  "md-skidz-shore-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-sleepfix-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-small-remainders-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-soundtrack-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-spawn-traffic-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-startscreen-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-stubfix-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-topo-scratch": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-skidz-upload": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-v13-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-waterline-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wave3-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wave4-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-waveb-scratch": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-skidz-wo11-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo15-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo16-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo1718-scratch": {
+   "dupes": 0,
+   "rows_stored": 318
+  },
+  "md-skidz-wo2-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo34-regen-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo34-scratch": {
+   "dupes": 0,
+   "rows_stored": 28
+  },
+  "md-skidz-wo34repair-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo34resign-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo5-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wo8-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-worldscale-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-skidz-wt-corners": {
+   "dupes": 0,
+   "rows_stored": 425
+  },
+  "md-skill-archive": {
+   "dupes": 0,
+   "rows_stored": 154
+  },
+  "md-skill-fetch-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-skills": {
+   "dupes": 0,
+   "rows_stored": 24
+  },
+  "md-small-org-stack": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-snapshots": {
+   "dupes": 0,
+   "rows_stored": 560
+  },
+  "md-sota-sweep": {
+   "dupes": 0,
+   "rows_stored": 11
+  },
+  "md-soul-drafts": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-space-inspections": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-space-versions": {
+   "dupes": 0,
+   "rows_stored": 25
+  },
+  "md-space_data": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-spaces": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-spec-reconciliation": {
+   "dupes": 0,
+   "rows_stored": 148
+  },
+  "md-splink-venv": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-sprint": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-sprint-2026-12-02": {
+   "dupes": 0,
+   "rows_stored": 222
+  },
+  "md-state": {
+   "dupes": 0,
+   "rows_stored": 3
+  },
+  "md-storage-audits": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-storage-triage": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-sun-eater": {
+   "dupes": 0,
+   "rows_stored": 1172
+  },
+  "md-supdox-worker-recovered": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-swarm-merge": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-sweep-memory": {
+   "dupes": 0,
+   "rows_stored": 426
+  },
+  "md-system": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-system-ontology": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-tasker-messenger": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-telemetry": {
+   "dupes": 0,
+   "rows_stored": 147
+  },
+  "md-temporal-graph": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-tentacle-corp": {
+   "dupes": 0,
+   "rows_stored": 64
+  },
+  "md-terminal-audit": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-terminal-audit-state": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-terminal-backup-systemd": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tests": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-testwire": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-thesis-defense": {
+   "dupes": 0,
+   "rows_stored": 17
+  },
+  "md-throughput": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-tiny-models-standup": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tiny-models-wiring": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-tiny-moe": {
+   "dupes": 0,
+   "rows_stored": 10
+  },
+  "md-tmp": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmp-build": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmp-drive-v2": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-tmp-ea": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmp-f10": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-tmp-organelle": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmp-pt": {
+   "dupes": 0,
+   "rows_stored": 95
+  },
+  "md-tmp-pytest": {
+   "dupes": 0,
+   "rows_stored": 88
+  },
+  "md-tmp-rescue-2026-11-20": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmp-wreck": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-tmpdir-probe": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-track7-batch2": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-transcripts": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-translink-repeater": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-treelite-research": {
+   "dupes": 0,
+   "rows_stored": 7
+  },
+  "md-tricycle-corp": {
+   "dupes": 0,
+   "rows_stored": 132
+  },
+  "md-ts-spaces": {
+   "dupes": 0,
+   "rows_stored": 54
+  },
+  "md-tuf-test-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-user": {
+   "dupes": 0,
+   "rows_stored": 47
+  },
+  "md-vancan-10-10": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-vancan-tricycle-150": {
+   "dupes": 0,
+   "rows_stored": 24
+  },
+  "md-vancouver-surveillance": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-verbatim-export": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-verifier-mission": {
+   "dupes": 0,
+   "rows_stored": 50
+  },
+  "md-verifier-organelles": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-verify-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-visual_grounding": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-vm-move-staging": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-voice": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-voice-intake": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-voices": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-war-campaign": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-war-of-minds": {
+   "dupes": 0,
+   "rows_stored": 113
+  },
+  "md-wasm-audit": {
+   "dupes": 0,
+   "rows_stored": 38
+  },
+  "md-watchtower": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-wire-4": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-wiring-audit": {
+   "dupes": 0,
+   "rows_stored": 535
+  },
+  "md-workers-ai-proxy": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-workflow-db": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-worktree-cleanup": {
+   "dupes": 0,
+   "rows_stored": 9
+  },
+  "md-wow-raid-decisions": {
+   "dupes": 0,
+   "rows_stored": 1
+  },
+  "md-wreck": {
+   "dupes": 0,
+   "rows_stored": 16
+  },
+  "md-wreck-canon-checker": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-wreck-gate2-scratch": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "md-wreck-github-surface": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-wreck-marketing": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-wreck-one-pager": {
+   "dupes": 0,
+   "rows_stored": 6
+  },
+  "md-wreck-outreach": {
+   "dupes": 0,
+   "rows_stored": 16
+  },
+  "md-wreck-plugin-map": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "md-wreck-teardown": {
+   "dupes": 0,
+   "rows_stored": 8
+  },
+  "md-wreck-work": {
+   "dupes": 0,
+   "rows_stored": 2
+  },
+  "md-your_files": {
+   "dupes": 0,
+   "rows_stored": 364
+  },
+  "md-zine-build": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "musedb-staging": {
+   "dupes": 0,
+   "rows_stored": 20520
+  },
+  "nim-round-1": {
+   "dupes": 0,
+   "rows_stored": 20
+  },
+  "pilot-corpus": {
+   "dupes": 0,
+   "rows_stored": 19905
+  },
+  "pilot-examples": {
+   "dupes": 0,
+   "rows_stored": 0
+  },
+  "postal2-rebuild": {
+   "dupes": 0,
+   "rows_stored": 4
+  },
+  "proof-ledger": {
+   "dupes": 0,
+   "rows_stored": 24607
+  },
+  "rea-eatme-drinkme": {
+   "dupes": 0,
+   "rows_stored": 295
+  },
+  "rea-register": {
+   "dupes": 0,
+   "rows_stored": 45
+  },
+  "rea-vibe-churn": {
+   "dupes": 0,
+   "rows_stored": 7219
+  },
+  "side-chat-items": {
+   "dupes": 0,
+   "rows_stored": 95914
+  },
+  "skidz-docs": {
+   "dupes": 0,
+   "rows_stored": 156
+  },
+  "skidz-release": {
+   "dupes": 0,
+   "rows_stored": 116
+  },
+  "skidz-repo-md": {
+   "dupes": 0,
+   "rows_stored": 508
+  }
+ },
+ "split_rule": "sha256(example_id) mod 10: 0-6 train, 7-8 calibration, 9 holdout (families with a pre-sealed holdout pass their splits through)",
+ "totals": {
+  "examples_total": 8830,
+  "labelled_rows": 30853,
+  "labels": 30853,
+  "rows_stored": 489039
+ }
+}

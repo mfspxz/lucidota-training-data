@@ -1,0 +1,19 @@
+source pilot-corpus: 19905 stored, 0 dupes
+source main-chat-slice: 3655 stored, 0 dupes
+source side-chat-items: 95914 stored, 0 dupes
+source chat-export-pages: 863 stored, 0 dupes
+source hypertimeline-inputs: 58603 stored, 0 dupes
+source eventd-outbox: 61288 stored, 0 dupes
+source agent-workdir: 72415 stored, 0 dupes
+source musedb-staging: 18792 stored, 0 dupes
+source proof-ledger: 23418 stored, 0 dupes
+source falsification-compute: 276 stored, 0 dupes
+source falsification-adversarial: 24 stored, 0 dupes
+source full-send-receipts: 211 stored, 0 dupes
+source louisiana-receipts: 48 stored, 0 dupes
+source nim-round-1: 20 stored, 0 dupes
+source cybench-trajectories: 190 stored, 0 dupes
+source exploitbench-v8: 5 stored, 0 dupes
+source pilot-examples: 0 stored, 0 dupes
+GATE PASSED: zero credential-shape hits in training outputs
+DONE: 355627 records, 8599 examples, 990 captured secrets

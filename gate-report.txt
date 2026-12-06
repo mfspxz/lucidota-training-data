@@ -1,0 +1,19 @@
+pattern_hits	0	(?<![A-Za-z0-9])sk-(proj-|ant-|or-v1-)?[A-Za-z0-9_-]{16,}
+pattern_hits	0	(ghp|gho|ghu|ghs|ghr)_[A-Za-z0-9]{20,}
+pattern_hits	0	github_pat_[A-Za-z0-9_]{22,}
+pattern_hits	0	cfut_[A-Za-z0-9_-]{10,}
+pattern_hits	0	bb_live_[A-Za-z0-9]{8,}
+pattern_hits	0	dc_live_[A-Za-z0-9]{8,}
+pattern_hits	0	Bearer +[A-Za-z0-9._~+/=-]{16,}
+pattern_hits	0	eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{4,}
+pattern_hits	0	AKIA[0-9A-Z]{16}
+pattern_hits	0	AIza[0-9A-Za-z_-]{30,}
+pattern_hits	0	xox[baprs]-[A-Za-z0-9-]{10,}
+pattern_hits	0	nvapi-[A-Za-z0-9_-]{16,}
+pattern_hits	0	gsk_[A-Za-z0-9]{20,}
+pattern_hits	0	hf_[A-Za-z0-9]{24,}
+pattern_hits	0	SG\.[A-Za-z0-9_-]{16,}\.[A-Za-z0-9_-]{16,}
+pattern_hits	0	(?i)(password|passwd|pwd) *[:=] *[^ ]{4,}
+pattern_hits	0	(?i)(api[_-]?key|secret|access[_-]?token|auth[_-]?token) *[:=] *[A-Za-z0-9._~+/=-]{8,}
+TOTAL_CREDENTIAL_SHAPE_HITS	0
+EXCLUDED_FROM_SWEEP	recovery-secrets.local.jsonl (recovery dump: the capture channel itself)

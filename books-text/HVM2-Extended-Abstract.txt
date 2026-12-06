@@ -1,0 +1,175 @@
+   HVM2: Interaction Combinator Evaluator - Extended Abstract
+        Victor Taelin                Francisco Javier Grecco                  Nicolas Abril                  Enrico Zandomeni Borba
+   taelin@higherorderco.com                  Carman                     nicolas@higherorderco.com              enricozb@higherorderco.com
+     Higher Order Company              fgreccocarman@gmail.com            Higher Order Company                    Higher Order Company
+      Rio de Janeiro, Brazil                                                  Curitiba, Brazil                   Amsterdam, Netherlands
+
+Abstract                                                                  The syntax as a BNF grammar is:
+We present a preview of HVM2, an eﬃcient and massively parallel                 <Def> ::= "@" <alphanumeric> "=" <Net>
+GPU and CPU evaluator for a system of extended Interaction Com-
+binators. When compiling non-sequential programs from a high-                   <Net> ::= <Tree> ("&" <Tree> "~" <Tree>)*
+level programming language to HVM2 and executing them on the
+                                                                                <Tree> ::=
+C and CUDA runtimes, we achieved a large parallel speedup as a                      | <alphanumeric>         -- (VAR)iable
+function of cores available. We give an overview of HVM2′s the-                     | "*"                    -- (ERA)ser
+oretical foundations, implementation, early benchmarks, current                     | "@" <alphanumeric>     -- (REF)erence
+limitations, and future work.                                                       | <Numeric>              -- (NUM)eric
+                                                                                    | "(" <Tree> <Tree> ")" -- (CON)structor
+CCS Concepts                                                                        | "{" <Tree> <Tree> "}" -- (DUP)licator
+                                                                                    | "$(" <Tree> <Tree> ")" -- (OPE)rator
+• Computing methodologies → Massively parallel algorithms • Theory
+                                                                                    | "?(" <Tree> <Tree> ")" -- (SWI)tch
+of computation → Parallel computing models; Lambda calculus.
+                                                                                <Numeric> ::=
+Keywords                                                                            | <u32, i32, f32>
+                                                                                    | "[" <op> (<u32, i32, f32>)? "]"
+Interaction Combinators, Parallel Computation, Lambda Calculus
+                                                                        Nets represent packages [4], which are a collection of active pairs
+1 Introduction                                                          and one free port. Active pairs are also called redexes, since in
+Interaction Nets (INs) [3] and Interaction Combinators (ICs) [4]        HVM2 all active pairs can be reduced. For example,
+were introduced by Lafont as a minimal and concurrent model of                             t1 & v1 ~ w1 & .. & vn ~ wn
+computation. Lafont proved that ICs were not only Turing Com-
+plete, but also that the “complexity class and degree of parallelism”   represents the Net depicted in Figure 1, where t1, v1, w1, vn, and
+                                                                        wn are trees and 𝜔 is the wiring speciﬁed by pairs of VAR nodes.
+is preserved when encoding a TM in an Interaction Combinator
+system [4]. The locality and strong conﬂuence properties of ICs
+make it a promising target for massively parallel computation.
+However, it remained to be seen if this system could be imple-
+mented eﬃciently in practice.
+   In this paper, we answer this question positively. By storing In-
+teraction Combinator nodes in a memory-eﬃcient format, we’re
+able to implement its core operations (annihilation, commutation,
+and erasure) as lightweight C procedures and CUDA kernels. Fur-
+thermore, by representing wires as atomic variables, we’re able to
+perform interactions in a lock-free fashion and with minimal syn-
+chronization. We also extend this system with global deﬁnitions
+for fast function applications and with native numbers for fast nu-
+                                                                                               Figure 1: A sample Net¹
+meric operations.
+
+2 Syntax                                                                3 Extensions to Interaction Combinators
+                                                                        The CON, DUP, and ERA nodes correspond accordingly to Lafont’s
+HVM2′s syntax consists of an Interaction Calculus system which
+                                                                        constructor, duplicator, and eraser symbols [4], but behave like Maz-
+textually represents an Interaction Combinator system [2]. This
+                                                                        za’s Symmetric Interaction Combinators [6].
+textual system is capable of representing any arbitrary Interaction
+                                                                           REF nodes are an extension to Lafont’s ICs, and they represent
+Net, and it is therefore possible to represent “vicious circles” [4].
+                                                                        a reference to an immutable net that is expanded when it is one of
+We only consider HVM2 programs which do not contain any vi-
+                                                                        the two nodes in a redex. While not essential for the expressivity
+cious circles.
+                                                                        of the system, REF nodes are essential for performance. REFs en-
+   HVM2 extends Lafont’s ICs and has seven diﬀerent types of
+                                                                        able fast global functions and a degree of laziness in a strict setup
+agents or nodes. HVM2 also has variables to represent wires which
+                                                                        (critical to making GPU implementations viable).
+connect ports across nodes, and top-level deﬁnitions. Lastly, trees
+                                                                           Lastly, the NUM, OPE, and SWI nodes are also extensions, and they
+are either variables or nodes. The entry-point of an HVM2 program
+                                                                        enable eﬃcient mathematical operations and conditional branch-
+is the deﬁnition @main.
+                                                                        ing. This is in contrast to less-eﬃcient constructs such as Church
+                                                                        or Scott numerals.
+
+                                                                          ¹This is a modiﬁed image of a conﬁguration with multiple free ports [7].
+4 Interactions                                                                      threads each attempt to reduce neighboring redexes, there could
+Interactions are the term-rewriting rules that govern the reduction                 be contention. For example, consider a subset of a Net,
+of an HVM2 program. They are as follows:                                                   .. & (a b) ~ (d c) & .. & (c d) ~ (f e) & ..
+
+             A, B, C, D ≔ <Tree>                                                    represented graphically by Figure 2.
+                 (), {} ≔ CON | DUP | OPA | SWI ²                                                                           c
+                                                                                                   a                                            e
+                   ∙, ⚬ ≔ ERA | REF | NUM ³                                                        b                                            f
+                                                                                                                            d
+                   N, M ≔ NUM (Numbers or Operations)
+                                                                                                          Figure 2: A pair of redexes.
+                #n, #m ≔ NUM where n, m ∈ ℚ
+                      * ≔ ERA                                                       After reduction, a must be wired to e “through” d. However, both
+             x, y, z, w ≔ VAR                                                       threads will want to aﬀect what d is pointing to. We resolve this
+                                                                                    potential source of contention through linking.
+                 B contains x                        A is not a VAR node
+                    x ~ A                                  @foo ~ A
+                                                                                    5.3 Linking
+       (link⁴)    B[x ← A]
+                                            (call) expand(@foo) ~ A                 Since every variable occurs exactly twice, the link interaction with
+                                                                                    a variable x will also occur at most twice, but possibly at very dif-
+                     ∙~⚬                                   ∙ ~ (A B)                ferent times. When the ﬁrst link interaction occurs, a substitution
+            (void)                               (erase)     ∙~ A
+                                                             ∙~ B                   must be “deferred” until the second link interaction.
+                                                                                       This is accomplished by a global, atomic substitution map, which
+                  (A B) ~ {C D}                             (A B) ~ (C D)           tracks these deferred substitutions. When a variable is linked to
+   (commute)        {x y} ~ A             (annihilate)          A ~ C               a node, or to another variable, it is inserted into the substitution
+                    {z w} ~ B                                   B ~ D
+                                                                                    map. When that same variable is linked again, it will already have
+                    (x z) ~ C
+                    (y w) ~ D                                                       an entry in the substitution map, and then the proper redex will
+                                                                                    be constructed, and returned to the global redex collection.
+                     N ~ $(M A)                             #0 ~ ?(A B)                The substitution map can be represented eﬃciently with a ﬂat
+    (operate 1) op(N, M) ~ A                 (switch 1)      A ~ (B *)              buﬀer, where the index is the variable name, and the value is the
+                                                                                    node that has been substituted. This can be done atomically⁶, via a
+                 A is not a NUM node
+                      N ~ $(A B)
+                                                           #n+1 ~ ?(A B)
+                                           (switch 2) A ~ (* (#n B))                simple lock-free linker. In pseudocode, this roughly looks like:
+(operate 2)           A ~ $(N B)                                                      def link(subst: [Port; NUM_VARS], A: Port, B: Port):
+Note that rules are symmetric: if a rule applies to a redex A ~ B then                    while True:
+it also applies to B ~ A. Additionally, the type of the two nodes in                          if type(A) != VAR: swap(A, B)
+                                                                                              if type(A) != VAR: push_redex(A, B)
+an active pair uniquely determine which interaction rule to apply.                            got: Port = subst.set_atomic(A.var, B)
+                                                                                              if got is None: break
+5 Implementation                                                                              subst.set_atomic(A.var, None)
+                                                                                              A = got
+5.1 Memory Layout
+HVM2 is based on a 32-bit architecture. We represent wires con-                     6 Benchmarks
+nected to some main port with a 32-bit value. The lower 3 bits iden-                With an appropriate encoding of a subset⁷ [1,5] of 𝜆-calculus terms
+tify the type of node (VAR, REF, ERA, etc.) whose main port the wire                to HVM2 interaction combinators, we can write high-level pro-
+is connected to. This is a port’s tag. The upper 29 bits hold a port’s              grams to compare their execution speed and measure speed gains
+value. The interpretation of the value is dependent on the tag. The                 with respect to the number of threads.
+value is either an address (for binary CON, DUP, OPE, and SWI nodes),
+a virtual function address (for REF nodes), a 29-bit number⁵ (for
+                                                                                                   Program                      HVM2 C⁸   HVM2 CUDA⁹
+NUM nodes), a variable name (for VAR nodes), or 0 (for ERA nodes).
+Binary nodes are represented in memory as a pair of two ports.                                                     19            9.38s          0.27s
+                                                                                          sort_bitonic(𝑛 = 2            )
+Notice that ports store the type of node they are connecting to. Nodes
+                                                                                            sort_radix(𝑛 = 219 )                 2.95s          0.82s
+do not store their own type.
+                 Port = [29-bit Value][3-bit Tag]                                        sum_tree(𝑑 = 14, 𝑏 = 220 )             128.83s         6.97s
+                 Node = [32-bit Port][32-bit Port]
+                                                                                                Table 1: Benchmarks for Sorting Algorithms
+5.2 Multi-Threading                                                                 With the C runtime utilizing 24 threads and the CUDA runtime uti-
+Like in Lafont’s ICs, the interaction rules are local [3] and there-                lizing 32,768 threads, we see clear gains with respect to the num-
+fore can be reduced in parallel. HVM2 maintains a global collection                 ber of available threads. Due to the 32-bit architecture, the node
+of redexes that is mutated in parallel. However, because HVM2                       address space is limited to 4GB. A future 64-bit implementation
+has variables, distant parts of a net can be connected. When two                    could be possible on platforms supporting 128-bit atomics.
+
+  ² () and {} refer to diﬀerent binary nodes.                                          ⁶This critically depends on platforms providing 64-bit atomic operations.
+  ³∙, ⚬ refer to potentially diﬀerent nilary nodes.                                    ⁷Not all 𝜆-calculus terms reduce correctly in our system, as we do not in-
+  ⁴This is not technically an interaction in an IC sense, as variables are not      clude brackets or croissant nodes. The subset that do reduce soundly is still
+present in the graphical representation.                                            Turing Complete.
+  ⁵Number nodes are 24-bit numerals with a 5-bit tag. This tag is either a type        ⁸Executed on an AMD Ryzen 9 7900X 12-Core Processor
+(U24, I24, F24), or an operator (ADD, SUB, etc) for partially-applied operations.      ⁹Executed on an NVIDIA RTX 4090.
+References
+[1] Andrea Asperti and Stefano Guerrini. 1998. The optimal implementa-
+    tion of functional programming languages.
+[2] Maribel Fernández and Ian Mackie. 1999. Principles and Practice of De-
+    clarative Programming. Springer Berlin Heidelberg. https://doi.org/10.
+    1007/10704567
+[3] Yves Lafont. 1990. Interaction Nets. POPL '90 (1990). https://doi.org/10.
+    1145/96709.96718
+[4] Yves Lafont. 1997. Interaction Combinators. Information and Compu-
+    tation 137, 1 (August 1997), 69–101. https://doi.org/10.1006/inco.1997.
+    2643
+[5] John Lamping. 1990. An algorithm for optimal lambda calculus reduc-
+    tion. In Proceedings of the 17th ACM SIGPLAN-SIGACT symposium on
+    Principles of programming languages - POPL ’90 (POPL ’90), 1990. ACM
+    Press. https://doi.org/10.1145/96709.96711
+[6] Damiano Mazza. 2007. A denotational semantics for the symmetric
+    interaction combinators. Mathematical Structures in Computer Science
+    17, (2007), 527–562. https://doi.org/10.1017/S0960129507006135
+[7] Anton Salikhmetov. 2016. Token-passing Optimal Reduction with Em-
+    bedded Read-back. Electronic Proceedings in Theoretical Computer Sci-
+    ence 225, (September 2016), 45–54. https://doi.org/10.4204/eptcs.225.7
+
